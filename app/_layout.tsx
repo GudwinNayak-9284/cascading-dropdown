@@ -6,8 +6,8 @@ export default function RootLayout() {
 
   return (
     <Stack>
-      <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-      <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
+      <Stack.Screen name="screens/Country" options={{ headerShown: false }} />
+      <Stack.Screen name="screens/Results" options={{ headerShown: false }} />
     </Stack>
   );
 }

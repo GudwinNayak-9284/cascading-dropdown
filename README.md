@@ -1,50 +1,185 @@
-# Welcome to your Expo app 👋
+# 🌍 Cascading Location Selector
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A beautiful and intuitive React Native application built with Expo that allows users to select their location through cascading dropdowns for Country, State, and City.
 
-## Get started
+## 📱 Demo
 
-1. Install dependencies
+![App Demo](./assets/demo/cascading-dropdown.webm)
 
+## ✨ Features
+
+- 🌐 **Country Selection** - Browse and select from all countries worldwide
+- 🗺️ **State/Province Selection** - Dynamically loads states based on selected country
+- 🏙️ **City Selection** - Displays cities based on selected state
+- 🔍 **Search Functionality** - Search through countries, states, and cities
+- 🎨 **Beautiful UI** - Modern, clean interface with smooth animations
+- ⚡ **Real-time Data** - Fetches location data from Country State City API
+- 📱 **Responsive Design** - Works seamlessly on different screen sizes
+- ♿ **Accessibility** - Disabled states for dependent dropdowns
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+- Expo CLI
+- Android Studio (for Android) or Xcode (for iOS)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/GudwinNayak-9284/cascading-dropdown.git
+   cd cascading-dropdown
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on your device**
+   - **Android**: Press `a` or run `npm run android`
+   - **iOS**: Press `i` or run `npm run ios`
+   - **Web**: Press `w` or run `npm run web`
+   - **Expo Go**: Scan the QR code with Expo Go app
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🏗️ Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+```
+cascading-location-selector/
+├── app/
+│   ├── screens/
+│   │   ├── Country.tsx      # Main location selection screen
+│   │   └── Results.tsx      # Results display screen
+│   └── _layout.tsx          # Root layout
+├── components/
+│   └── Dropdown.tsx         # Reusable dropdown component
+├── services/
+│   └── api.ts              # API service for location data
+├── assets/
+│   └── images/
+│       └── location.png    # Location icon
+└── package.json
+```
 
-## Get a fresh project
+## 🔧 Technologies Used
 
-When you're ready, run:
+- **[Expo](https://expo.dev/)** - React Native framework
+- **[React Native](https://reactnative.dev/)** - Mobile app framework
+- **[TypeScript](https://www.typescriptlang.org/)** - Type safety
+- **[Expo Router](https://docs.expo.dev/router/introduction/)** - File-based routing
+- **[Country State City API](https://countrystatecity.in/)** - Location data provider
+- **[@expo/vector-icons](https://icons.expo.fyi/)** - Icon library
+
+## 📡 API Integration
+
+This app uses the [Country State City API](https://countrystatecity.in/) to fetch location data.
+
+### API Endpoints Used:
+- `GET /countries` - Fetch all countries
+- `GET /countries/{countryIso2}/states` - Fetch states by country
+- `GET /countries/{countryIso2}/states/{stateIso2}/cities` - Fetch cities by state
+
+### Authentication:
+The API requires an API key passed in the `X-CSCAPI-KEY` header.
+
+## 🎨 UI Components
+
+### Dropdown Component
+A custom, reusable dropdown component with:
+- Search functionality
+- Modal-based selection
+- Smooth animations
+- Disabled state support
+- Loading indicators
+
+### Country Selection Screen
+Features:
+- Cascading dropdown logic
+- Form validation
+- Loading states
+- Error handling
+- Beautiful card-based layout
+- Pro tip section
+
+## 📝 Usage
+
+1. **Launch the app** - You'll see the location selection screen
+2. **Select Country** - Tap the country dropdown and search/select your country
+3. **Select State** - Once country is selected, the state dropdown becomes active
+4. **Select City** - After selecting state, choose your city
+5. **Continue** - Tap the "Continue" button to see your selections
+6. **View Results** - See your selected location details on the results screen
+
+## 🛠️ Development
+
+### Available Scripts
 
 ```bash
+# Start development server
+npm start
+
+# Run on Android
+npm run android
+
+# Run on iOS
+npm run ios
+
+# Run on Web
+npm run web
+
+# Lint code
+npm run lint
+
+# Reset project
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Code Style
 
-## Learn more
+This project uses:
+- ESLint for code linting
+- TypeScript for type checking
+- Expo's recommended configuration
 
-To learn more about developing your project with Expo, look at the following resources:
+## 🤝 Contributing
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-## Join the community
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-Join our community of developers creating universal apps.
+## 📄 License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👤 Author
+
+**Gudwin Nayak**
+- GitHub: [@GudwinNayak-9284](https://github.com/GudwinNayak-9284)
+
+## 🙏 Acknowledgments
+
+- [Country State City API](https://countrystatecity.in/) for providing the location data
+- [Expo](https://expo.dev/) for the amazing development platform
+- All contributors and supporters of this project
+
+## 📞 Support
+
+If you have any questions or need help, please:
+- Open an issue on GitHub
+- Contact via GitHub profile
+
+---
+
+Made with ❤️ using React Native and Expo
