@@ -4,7 +4,7 @@ A beautiful and intuitive React Native application built with Expo that allows u
 
 ## 📱 Demo
 
-![App Demo](./assets/demo/cascading-dropdown.webm)
+![App Demo](./assets/demo/cascading-dropdown.gif)
 
 ## ✨ Features
 
